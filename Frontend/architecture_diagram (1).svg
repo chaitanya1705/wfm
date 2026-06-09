@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="44 -24 2347 1192" width="2347" height="1192" font-family="'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#64748B"/></marker>
+    <filter id="sh" x="-8%" y="-8%" width="116%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#00000014"/></filter>
+    <linearGradient id="g_frontend" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#EEF2FF"/><stop offset="100%" stop-color="#C7D2FE"/></linearGradient>
+    <linearGradient id="g_gateway" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F5F3FF"/><stop offset="100%" stop-color="#DDD6FE"/></linearGradient>
+    <linearGradient id="g_microservice" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#EFF6FF"/><stop offset="100%" stop-color="#BFDBFE"/></linearGradient>
+    <linearGradient id="g_auth" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFBEB"/><stop offset="100%" stop-color="#FDE68A"/></linearGradient>
+    <linearGradient id="g_database" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFF7ED"/><stop offset="100%" stop-color="#FDBA74"/></linearGradient>
+    <linearGradient id="g_cache" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F0FDF4"/><stop offset="100%" stop-color="#BBF7D0"/></linearGradient>
+    <linearGradient id="g_external" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F8FAFC"/><stop offset="100%" stop-color="#E2E8F0"/></linearGradient>
+    <linearGradient id="g_service" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#EFF6FF"/><stop offset="100%" stop-color="#BFDBFE"/></linearGradient>
+  </defs>
+  <rect x="44" y="-24" width="2347" height="1192" fill="#F8FAFC" rx="0"/>
+  <text x="1217.5" y="10.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0F172A" letter-spacing="-0.3">Hybrid: Event-Driven + CQRS (modular services)</text>
+  <rect x="52" y="48" width="2331" height="122" rx="12" fill="#F5F7FF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="66" y="66" font-size="9" font-weight="700" fill="#CBD5E1" letter-spacing="1.5">CLIENT LAYER</text>
+  <rect x="52" y="228" width="2331" height="122" rx="12" fill="#F8F5FF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="66" y="246" font-size="9" font-weight="700" fill="#CBD5E1" letter-spacing="1.5">EDGE / GATEWAY</text>
+  <rect x="52" y="428" width="2331" height="122" rx="12" fill="#EFF6FF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="66" y="446" font-size="9" font-weight="700" fill="#CBD5E1" letter-spacing="1.5">APPLICATION SERVICES</text>
+  <rect x="52" y="648" width="2331" height="122" rx="12" fill="#FFF8F0" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="66" y="666" font-size="9" font-weight="700" fill="#CBD5E1" letter-spacing="1.5">DATA &amp; STORAGE</text>
+  <rect x="52" y="428" width="2331" height="710" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="66" y="446" font-size="9" font-weight="700" fill="#CBD5E1" letter-spacing="1.5">EXTERNAL SYSTEMS</text>
+  <path d="M 700.0,144.0 L 700.0,260.0" fill="none" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="684.0" y="193.0" width="32.0" height="14" rx="4" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="700.0" y="204.0" text-anchor="middle" font-size="9" fill="#64748B">HTTPS</text>
+  <path d="M 700.0,324.0 V 392.0 H 635.0 V 460.0" fill="none" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="654.7" y="383.0" width="25.6" height="14" rx="4" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="667.5" y="394.0" text-anchor="middle" font-size="9" fill="#64748B">REST</text>
+  <path d="M 720.0,492.0 L 775.0,492.0" fill="none" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="734.7" y="483.0" width="25.6" height="14" rx="4" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="747.5" y="494.0" text-anchor="middle" font-size="9" fill="#64748B">REST</text>
+  <path d="M 945.0,492.0 L 1000.0,492.0" fill="none" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="959.7" y="483.0" width="25.6" height="14" rx="4" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="972.5" y="494.0" text-anchor="middle" font-size="9" fill="#64748B">REST</text>
+  <path d="M 1170.0,492.0 L 1450.0,492.0" fill="none" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="1297.2" y="483.0" width="25.6" height="14" rx="4" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="1310.0" y="494.0" text-anchor="middle" font-size="9" fill="#64748B">REST</text>
+  <path d="M 1620.0,492.0 L 1900.0,492.0" fill="none" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="1747.2" y="483.0" width="25.6" height="14" rx="4" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="1760.0" y="494.0" text-anchor="middle" font-size="9" fill="#64748B">REST</text>
+  <path d="M 1900.0,492.0 L 1845.0,492.0" fill="none" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="1859.7" y="483.0" width="25.6" height="14" rx="4" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="1872.5" y="494.0" text-anchor="middle" font-size="9" fill="#64748B">REST</text>
+  <path d="M 1675.0,492.0 L 495.0,492.0" fill="none" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="1072.2" y="483.0" width="25.6" height="14" rx="4" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="1085.0" y="494.0" text-anchor="middle" font-size="9" fill="#64748B">REST</text>
+  <path d="M 325.0,492.0 L 270.0,492.0" fill="none" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="284.7" y="483.0" width="25.6" height="14" rx="4" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="297.5" y="494.0" text-anchor="middle" font-size="9" fill="#64748B">REST</text>
+  <path d="M 270.0,492.0 L 1225.0,492.0" fill="none" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="734.7" y="483.0" width="25.6" height="14" rx="4" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="747.5" y="494.0" text-anchor="middle" font-size="9" fill="#64748B">REST</text>
+  <path d="M 410.0,524.0 H 498.5 V 680.0 H 587.0" fill="none" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="488.9" y="593.0" width="19.2" height="14" rx="4" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="498.5" y="604.0" text-anchor="middle" font-size="9" fill="#64748B">SQL</text>
+  <path d="M 270.0,492.0 H 386.0 V 712.0 H 502.0" fill="none" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="376.4" y="593.0" width="19.2" height="14" rx="4" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="386.0" y="604.0" text-anchor="middle" font-size="9" fill="#64748B">SQL</text>
+  <path d="M 1225.0,492.0 H 948.5 V 712.0 H 672.0" fill="none" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="938.9" y="593.0" width="19.2" height="14" rx="4" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="948.5" y="604.0" text-anchor="middle" font-size="9" fill="#64748B">SQL</text>
+  <path d="M 635.0,524.0 H 723.5 V 680.0 H 812.0" fill="none" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="713.9" y="593.0" width="19.2" height="14" rx="4" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="723.5" y="604.0" text-anchor="middle" font-size="9" fill="#64748B">TCP</text>
+  <path d="M 720.0,492.0 L 2165.0,492.0" fill="none" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="1429.7" y="483.0" width="25.6" height="14" rx="4" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="1442.5" y="494.0" text-anchor="middle" font-size="9" fill="#64748B">REST</text>
+  <path d="M 720.0,492.0 H 1442.5 V 576.0 H 2165.0" fill="none" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="1429.7" y="525.0" width="25.6" height="14" rx="4" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="1442.5" y="536.0" text-anchor="middle" font-size="9" fill="#64748B">REST</text>
+  <path d="M 720.0,492.0 H 1442.5 V 660.0 H 2165.0" fill="none" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="1429.7" y="567.0" width="25.6" height="14" rx="4" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="1442.5" y="578.0" text-anchor="middle" font-size="9" fill="#64748B">REST</text>
+  <path d="M 720.0,492.0 H 1442.5 V 744.0 H 2165.0" fill="none" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="1429.7" y="609.0" width="25.6" height="14" rx="4" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="1442.5" y="620.0" text-anchor="middle" font-size="9" fill="#64748B">REST</text>
+  <path d="M 720.0,492.0 H 1442.5 V 828.0 H 2165.0" fill="none" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="1429.7" y="651.0" width="25.6" height="14" rx="4" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="1442.5" y="662.0" text-anchor="middle" font-size="9" fill="#64748B">REST</text>
+  <path d="M 720.0,492.0 H 1442.5 V 912.0 H 2165.0" fill="none" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="1429.7" y="693.0" width="25.6" height="14" rx="4" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="1442.5" y="704.0" text-anchor="middle" font-size="9" fill="#64748B">REST</text>
+  <path d="M 720.0,492.0 H 1442.5 V 996.0 H 2165.0" fill="none" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="1429.7" y="735.0" width="25.6" height="14" rx="4" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="1442.5" y="746.0" text-anchor="middle" font-size="9" fill="#64748B">REST</text>
+  <path d="M 720.0,492.0 H 1442.5 V 1080.0 H 2165.0" fill="none" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="1413.7" y="777.0" width="57.6" height="14" rx="4" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="1442.5" y="788.0" text-anchor="middle" font-size="9" fill="#64748B">File|REST</text>
+  <rect x="615" y="80" width="170" height="64" rx="10" ry="10" fill="url(#g_frontend)" stroke="#6366F1" stroke-width="1.5" filter="url(#sh)"/>
+  <text x="700.0" y="119.0" text-anchor="middle" font-size="11" font-weight="700" fill="#3730A3">Web Client</text>
+  <polygon points="700.0,260.0 785.0,272.8 785.0,311.2 700.0,324.0 615.0,311.2 615.0,272.8" fill="url(#g_gateway)" stroke="#8B5CF6" stroke-width="1.5" filter="url(#sh)"/>
+  <text x="700.0" y="299.0" text-anchor="middle" font-size="11" font-weight="700" fill="#5B21B6">API Gateway</text>
+  <rect x="550" y="460" width="170" height="64" rx="10" ry="10" fill="url(#g_microservice)" stroke="#3B82F6" stroke-width="1.5" filter="url(#sh)"/>
+  <text x="635.0" y="492.0" text-anchor="middle" font-size="11" font-weight="700" fill="#1E3A8A">Connectors &amp;</text>
+  <text x="635.0" y="506.0" text-anchor="middle" font-size="11" font-weight="700" fill="#1E3A8A">Ingestion Layer</text>
+  <rect x="775" y="460" width="170" height="64" rx="10" ry="10" fill="url(#g_microservice)" stroke="#3B82F6" stroke-width="1.5" filter="url(#sh)"/>
+  <text x="860.0" y="492.0" text-anchor="middle" font-size="11" font-weight="700" fill="#1E3A8A">Event Bus /</text>
+  <text x="860.0" y="506.0" text-anchor="middle" font-size="11" font-weight="700" fill="#1E3A8A">Streaming Layer</text>
+  <rect x="1000" y="460" width="170" height="64" rx="10" ry="10" fill="url(#g_auth)" stroke="#F59E0B" stroke-width="1.5" filter="url(#sh)"/>
+  <text x="1085.0" y="492.0" text-anchor="middle" font-size="11" font-weight="700" fill="#78350F">Identity</text>
+  <text x="1085.0" y="506.0" text-anchor="middle" font-size="11" font-weight="700" fill="#78350F">Resolution &amp;</text>
+  <rect x="1450" y="460" width="170" height="64" rx="10" ry="10" fill="url(#g_microservice)" stroke="#3B82F6" stroke-width="1.5" filter="url(#sh)"/>
+  <text x="1535.0" y="492.0" text-anchor="middle" font-size="11" font-weight="700" fill="#1E3A8A">Profile Store</text>
+  <text x="1535.0" y="506.0" text-anchor="middle" font-size="11" font-weight="700" fill="#1E3A8A">(Read-Optimized</text>
+  <rect x="1900" y="460" width="170" height="64" rx="10" ry="10" fill="url(#g_microservice)" stroke="#3B82F6" stroke-width="1.5" filter="url(#sh)"/>
+  <text x="1985.0" y="492.0" text-anchor="middle" font-size="11" font-weight="700" fill="#1E3A8A">Segment Evaluation</text>
+  <text x="1985.0" y="506.0" text-anchor="middle" font-size="11" font-weight="700" fill="#1E3A8A">Engine (Real-time</text>
+  <rect x="1675" y="460" width="170" height="64" rx="10" ry="10" fill="url(#g_microservice)" stroke="#3B82F6" stroke-width="1.5" filter="url(#sh)"/>
+  <text x="1760.0" y="492.0" text-anchor="middle" font-size="11" font-weight="700" fill="#1E3A8A">REST API /</text>
+  <text x="1760.0" y="506.0" text-anchor="middle" font-size="11" font-weight="700" fill="#1E3A8A">Activation Service</text>
+  <rect x="325" y="460" width="170" height="64" rx="10" ry="10" fill="url(#g_microservice)" stroke="#3B82F6" stroke-width="1.5" filter="url(#sh)"/>
+  <text x="410.0" y="492.0" text-anchor="middle" font-size="11" font-weight="700" fill="#1E3A8A">Compliance &amp; Data</text>
+  <text x="410.0" y="506.0" text-anchor="middle" font-size="11" font-weight="700" fill="#1E3A8A">Governance</text>
+  <rect x="100" y="460" width="170" height="64" rx="10" ry="10" fill="url(#g_microservice)" stroke="#3B82F6" stroke-width="1.5" filter="url(#sh)"/>
+  <text x="185.0" y="492.0" text-anchor="middle" font-size="11" font-weight="700" fill="#1E3A8A">Admin Console &amp;</text>
+  <text x="185.0" y="506.0" text-anchor="middle" font-size="11" font-weight="700" fill="#1E3A8A">Configuration</text>
+  <rect x="502" y="694" width="170" height="36" fill="url(#g_database)" stroke="#EA580C" stroke-width="1.5"/>
+  <ellipse cx="587.0" cy="694" rx="85.0" ry="14" fill="#FDBA74" stroke="#EA580C" stroke-width="1.5"/>
+  <path d="M 502,730 A 85.0,14 0 0,0 672,730" fill="#FFF7ED" stroke="#EA580C" stroke-width="1.5" opacity="0.7"/>
+  <text x="587.0" y="719.0" text-anchor="middle" font-size="11" font-weight="700" fill="#7C2D12">Primary Database</text>
+  <rect x="727" y="694" width="170" height="36" fill="url(#g_cache)" stroke="#16A34A" stroke-width="1.5"/>
+  <ellipse cx="812.0" cy="694" rx="85.0" ry="14" fill="#BBF7D0" stroke="#16A34A" stroke-width="1.5"/>
+  <path d="M 727,730 A 85.0,14 0 0,0 897,730" fill="#F0FDF4" stroke="#16A34A" stroke-width="1.5" opacity="0.7"/>
+  <text x="812.0" y="719.0" text-anchor="middle" font-size="11" font-weight="700" fill="#14532D">Redis Cache</text>
+  <rect x="2165" y="460" width="170" height="64" rx="16" ry="16" fill="url(#g_external)" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6 3" filter="url(#sh)"/>
+  <text x="2250.0" y="499.0" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">Salesforce</text>
+  <rect x="2165" y="544" width="170" height="64" rx="16" ry="16" fill="url(#g_external)" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6 3" filter="url(#sh)"/>
+  <text x="2250.0" y="583.0" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">Shopify</text>
+  <rect x="2165" y="628" width="170" height="64" rx="16" ry="16" fill="url(#g_external)" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6 3" filter="url(#sh)"/>
+  <text x="2250.0" y="667.0" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">Zendesk</text>
+  <rect x="2165" y="712" width="170" height="64" rx="16" ry="16" fill="url(#g_external)" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6 3" filter="url(#sh)"/>
+  <text x="2250.0" y="751.0" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">HubSpot</text>
+  <rect x="2165" y="796" width="170" height="64" rx="16" ry="16" fill="url(#g_external)" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6 3" filter="url(#sh)"/>
+  <text x="2250.0" y="828.0" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">Authentication /</text>
+  <text x="2250.0" y="842.0" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">Identity Provider</text>
+  <rect x="2165" y="880" width="170" height="64" rx="16" ry="16" fill="url(#g_external)" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6 3" filter="url(#sh)"/>
+  <text x="2250.0" y="912.0" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">Downstream</text>
+  <text x="2250.0" y="926.0" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">Activation</text>
+  <rect x="2165" y="964" width="170" height="64" rx="16" ry="16" fill="url(#g_external)" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6 3" filter="url(#sh)"/>
+  <text x="2250.0" y="996.0" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">Monitoring /</text>
+  <text x="2250.0" y="1010.0" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">Alerting Systems</text>
+  <rect x="2165" y="1048" width="170" height="64" rx="16" ry="16" fill="url(#g_external)" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6 3" filter="url(#sh)"/>
+  <text x="2250.0" y="1080.0" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">Data Lake /</text>
+  <text x="2250.0" y="1094.0" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">Analytics</text>
+  <rect x="1225" y="460" width="170" height="64" rx="10" ry="10" fill="url(#g_service)" stroke="#3B82F6" stroke-width="1.5" filter="url(#sh)"/>
+  <text x="1310.0" y="499.0" text-anchor="middle" font-size="11" font-weight="700" fill="#1E3A8A">Other Services</text>
+</svg>

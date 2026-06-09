@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ITCI Nexus — Enterprise Workforce Orchestration System">
+    <title>ITCI Nexus — Workforce Orchestration</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+
+<body>
+    <div class="app-container">
+
+        <!-- ═══ HEADER ═══ -->
+        <header class="app-header" id="app-header">
+            <div class="app-logo">
+                <div class="logo-icon"><i data-lucide="zap" style="color: white; width: 24px; height: 24px;"></i></div>
+                <div class="logo-text">
+                    <h1>ITCI Nexus</h1>
+                    <span>Workforce Orchestration System</span>
+                </div>
+            </div>
+            <div class="header-actions">
+                <span id="status-indicator" style="font-size:0.78rem; color:var(--text-muted);">Loading…</span>
+            </div>
+        </header>
+
+        <!-- ═══ NAVIGATION ═══ -->
+        <nav class="nav-tabs" id="nav-tabs">
+            <button class="nav-tab active" data-section="dashboard" id="tab-dashboard">
+                <i data-lucide="layout-dashboard" class="nav-icon"></i> Dashboard
+            </button>
+            <button class="nav-tab" data-section="demands" id="tab-demands">
+                <i data-lucide="clipboard-list" class="nav-icon"></i> Demands
+            </button>
+            <button class="nav-tab" data-section="matching" id="tab-matching">
+                <i data-lucide="target" class="nav-icon"></i> Match Engine
+            </button>
+            <button class="nav-tab" data-section="employees" id="tab-employees">
+                <i data-lucide="users" class="nav-icon"></i> Employees
+            </button>
+            <button class="nav-tab" data-section="history" id="tab-history">
+                <i data-lucide="history" class="nav-icon"></i> History
+            </button>
+            <button class="nav-tab" data-section="upload" id="tab-upload">
+                <i data-lucide="upload" class="nav-icon"></i> Data Upload
+            </button>
+        </nav>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!-- SECTION: DASHBOARD                                      -->
+        <section class="section active" id="section-dashboard">
+            <div class="kpi-grid" id="kpi-grid">
+                <div class="kpi-card accent-indigo">
+                    <div class="kpi-icon"><i data-lucide="users"></i></div>
+                    <div class="kpi-label">Total Employees</div>
+                    <div class="kpi-value" id="kpi-total-emp">—</div>
+                    <div class="kpi-sub" id="kpi-dept-count"></div>
+                </div>
+                <div class="kpi-card accent-cyan">
+                    <div class="kpi-icon"><i data-lucide="user-plus"></i></div>
+                    <div class="kpi-label">Bench Employees</div>
+                    <div class="kpi-value" id="kpi-bench">—</div>
+                    <div class="kpi-sub">Available for staffing</div>
+                </div>
+                <div class="kpi-card accent-amber">
+                    <div class="kpi-icon"><i data-lucide="clipboard-list"></i></div>
+                    <div class="kpi-label">Active Demands</div>
+                    <div class="kpi-value" id="kpi-demands">—</div>
+                    <div class="kpi-sub" id="kpi-high-pri"></div>
+                </div>
+                <div class="kpi-card accent-emerald">
+                    <div class="kpi-icon"><i data-lucide="pie-chart"></i></div>
+                    <div class="kpi-label">Avg Allocation</div>
+                    <div class="kpi-value" id="kpi-avg-alloc">—</div>
+                    <div class="kpi-sub">Across workforce</div>
+                </div>
+                <div class="kpi-card accent-rose">
+                    <div class="kpi-icon"><i data-lucide="award"></i></div>
+                    <div class="kpi-label">Unique Skills</div>
+                    <div class="kpi-value" id="kpi-skills">—</div>
+                    <div class="kpi-sub">In talent pool</div>
+                </div>
+            </div>
+
+            <div class="glass-panel">
+                <div class="panel-header">
+                    <div class="panel-title"><i data-lucide="clock" class="icon"></i> Recent Match Runs</div>
+                </div>
+                <div id="dashboard-recent" class="data-table-wrapper">
+                    <div class="loading-overlay">
+                        <div class="loading-spinner"></div> Loading…
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!-- SECTION: DEMANDS                                        -->
+        <section class="section" id="section-demands">
+            <div class="glass-panel">
+                <div class="panel-header">
+                    <div class="panel-title"><i data-lucide="clipboard-list" class="icon"></i> Sales Order Demands</div>
+                </div>
+                <div class="input-group" style="margin-bottom:16px;">
+                    <input class="form-input search-input" id="demand-search" type="text"
+                        placeholder="Search by SO ID, skill, role, customer…">
+                    <select class="form-select" id="demand-priority-filter">
+                        <option value="">All Priorities</option>
+                        <option value="High">High</option>
+                        <option value="Medium">Medium</option>
+                        <option value="Low">Low</option>
+                    </select>
+                    <select class="form-select" id="demand-dept-filter">
+                        <option value="">All Departments</option>
+                    </select>
+                    <button class="btn btn-primary" id="demand-load-btn"><i data-lucide="refresh-cw"
+                            class="btn-icon"></i> Load Demands</button>
+                </div>
+                <div id="demand-table-container" class="data-table-wrapper">
+                    <div class="loading-overlay">
+                        <div class="loading-spinner"></div> Loading…
+                    </div>
+                </div>
+                <div class="pagination" id="demand-pagination"></div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!-- SECTION: MATCH ENGINE                                   -->
+        <section class="section" id="section-matching">
+            <div class="split-layout">
+                <!-- Left -->
+                <div>
+                    <div class="glass-panel">
+                        <div class="panel-header">
+                            <div class="panel-title"><i data-lucide="target" class="icon"></i> Demand Input</div>
+                        </div>
+                        <div style="margin-bottom:14px;">
+                            <label style="font-size:0.78rem; color:var(--text-muted); font-weight:600;">Match by SO
+                                ID</label>
+                            <div class="input-group" style="margin-top:6px;">
+                                <input class="form-input" id="match-so-id" type="text"
+                                    placeholder="Enter SO ID (e.g. 770487)">
+                                <button class="btn btn-primary" id="match-so-btn"><i data-lucide="search"
+                                        class="btn-icon"></i> Run Match</button>
+                            </div>
+                        </div>
+                        <div style="border-top:1px solid var(--border-subtle); padding-top:14px;">
+                            <label style="font-size:0.78rem; color:var(--text-muted); font-weight:600;">Or: Raw Demand
+                                Signal</label>
+                            <textarea class="raw-signal-area" id="match-raw-signal"
+                                placeholder="Describe your requirement in natural language…&#10;e.g. Need 2 senior Java developers with AWS experience for 6 months"></textarea>
+                            <div class="input-group" style="margin-top:8px;">
+                                <input class="form-input" id="match-raw-dept" placeholder="Department (SSL)">
+                                <input class="form-input" id="match-raw-domain" placeholder="Domain">
+                            </div>
+                            <div class="input-group" style="margin-top:8px;">
+                                <select class="form-select" id="match-priority-filter">
+                                    <option value="bench">1st Priority: Bench</option>
+                                    <option value="open">1st Priority: Open / All</option>
+                                </select>
+                                <button class="btn btn-primary" id="match-raw-btn"><i data-lucide="search"
+                                        class="btn-icon"></i> Match Signal</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Decoded Demand -->
+                    <div class="glass-panel" id="decoded-demand-panel" style="display:none;">
+                        <div class="panel-header">
+                            <div class="panel-title"><i data-lucide="file-check" class="icon"></i> Decoded Requirement
+                            </div>
+                        </div>
+                        <div id="decoded-demand-content"></div>
+                    </div>
+                </div>
+
+                <!-- Right -->
+                <div>
+                    <div class="glass-panel" id="match-results-panel" style="display:none;">
+                        <div class="panel-header">
+                            <div class="panel-title"><i data-lucide="award" class="icon"></i> Match Results</div>
+                            <div id="match-summary-badges"></div>
+                        </div>
+                        <div id="match-results-content"></div>
+                    </div>
+
+                    <!-- Gap Analysis -->
+                    <div class="glass-panel" id="gap-panel" style="display:none;">
+                        <div class="panel-header">
+                            <div class="panel-title"><i data-lucide="triangle-alert" class="icon"></i> Gap Analysis
+                            </div>
+                        </div>
+                        <div id="gap-content"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!-- SECTION: EMPLOYEES                                      -->
+        <section class="section" id="section-employees">
+            <div class="glass-panel">
+                <div class="panel-header">
+                    <div class="panel-title"><i data-lucide="users" class="icon"></i> Workforce Directory</div>
+                </div>
+                <div class="input-group" style="margin-bottom:16px;">
+                    <select class="form-select" id="emp-dept-filter">
+                        <option value="">All Departments</option>
+                    </select>
+                    <select class="form-select" id="emp-alloc-filter">
+                        <option value="all">All Employees</option>
+                        <option value="bench">Bench Only (0% Alloc)</option>
+                        <option value="partial">Partially Allocated (&lt; 100%)</option>
+                    </select>
+                    <button class="btn btn-primary" id="emp-load-btn"><i data-lucide="refresh-cw" class="btn-icon"></i>
+                        Load Employees</button>
+                </div>
+                <div id="emp-table-container" class="data-table-wrapper">
+                    <div class="empty-state">
+                        <i data-lucide="search" style="width:40px;height:40px;color:var(--text-muted);opacity:0.5;"></i>
+                        <div>Select filters and click Load</div>
+                    </div>
+                </div>
+                <div class="pagination" id="emp-pagination"></div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!-- SECTION: HISTORY                                        -->
+        <section class="section" id="section-history">
+            <div class="glass-panel">
+                <div class="panel-header">
+                    <div class="panel-title"><i data-lucide="history" class="icon"></i> Match History</div>
+                    <button class="btn btn-sm" id="history-refresh-btn"><i data-lucide="refresh-cw"
+                            class="btn-icon"></i> Refresh</button>
+                </div>
+                <div id="history-table-container" class="data-table-wrapper">
+                    <div class="loading-overlay">
+                        <div class="loading-spinner"></div> Loading…
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!-- SECTION: DATA UPLOAD                                    -->
+        <section class="section" id="section-upload">
+            <div class="glass-panel">
+                <div class="panel-header">
+                    <div class="panel-title"><i data-lucide="upload-cloud" class="icon"></i> Data Upload</div>
+                </div>
+
+                <div class="split-layout" style="grid-template-columns: 1fr; margin-bottom: 20px;">
+                    <div>
+                        <div style="margin-bottom:14px;">
+                            <label style="font-size:0.85rem; font-weight:600; display:block; margin-bottom:4px;">1. RIS
+                                Data (CSV)</label>
+                            <input type="file" id="upload-ris" accept=".csv" class="form-input">
+                        </div>
+                        <div style="margin-bottom:14px;">
+                            <label style="font-size:0.85rem; font-weight:600; display:block; margin-bottom:4px;">2. SO
+                                Ageing Data (CSV)</label>
+                            <input type="file" id="upload-soageing" accept=".csv" class="form-input">
+                        </div>
+                        <div style="margin-bottom:14px;">
+                            <label style="font-size:0.85rem; font-weight:600; display:block; margin-bottom:4px;">3.
+                                Synthetic Skill Data (CSV)</label>
+                            <input type="file" id="upload-skills" accept=".csv" class="form-input">
+                        </div>
+                        <div style="margin-top:20px;">
+                            <button class="btn btn-primary" id="btn-preview-data"><i data-lucide="eye"
+                                    class="btn-icon"></i> Preview Columns</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="preview-panel"
+                    style="display:none; border-top: 1px solid var(--border-subtle); padding-top: 20px;">
+                    <h3 style="margin-bottom: 12px; font-size: 1rem;"><i data-lucide="list"></i> Column Previews</h3>
+                    <div id="preview-content"></div>
+                    <div style="margin-top: 20px;">
+                        <button class="btn btn-primary" id="btn-ingest-data"><i data-lucide="database"
+                                class="btn-icon"></i> Confirm & Ingest</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <script src="app.js"></script>
+    <script>
+        // Initialize Lucide icons on load
+        document.addEventListener('DOMContentLoaded', () => {
+            lucide.createIcons();
+        });
+    </script>
+</body>
+
+</html>

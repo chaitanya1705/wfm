@@ -1,0 +1,37 @@
+"WorkForge Analysis Export"
+"SO ID","SIG-877572"
+"Role","TEAMMEMBER"
+"Department","GIC_ADM"
+"Primary Skill","Java"
+"Qty Required","3"
+"Experience Required","4 to 6"
+"Agent","Demand Agent"
+"Status","warning"
+"Analysis Summary","**Executive Summary**
+
+**Demand Overview:** The current requirement for the TEAMMEMBER role (Grade IS2) stands at 3 positions. Presently, only 1 viable candidate has been identified, resulting in a shortfall of 2.
+
+**Match Status:** Out of the 3 needed, only 1 match has been found, indicating a significant talent gap.
+
+**Key Actions Recommended:**
+1. **Upskill Training** for Rahul Chauhan (High Priority) to address AWS skills within 3 months.
+2. **External Hiring** for candidates proficient in Java and AWS (High Priority) within 6 months to fill the remaining shortfall.
+3. **Cross-Deployment** of Vivaan Pandey (Medium Priority) within 1 month to support the role while he undergoes necessary training.
+
+**Risk Assessment:** The primary risk is the potential delay in filling the TEAMMEMBER positions, which could impact project timelines. Immediate action on upskilling and external hiring is critical to mitigate this risk."
+"Exported At","3/16/2026, 9:05:26 PM"
+
+"#","Employee Name","Employee ID","Grade","Department","Match Score","Bench Status","Allocation %","Seniority","Experience (yrs)","Matched Skills","Missing Skills"
+"1","Vivaan Pandey","339065","LN4","ADM","100","Bench","0%","Senior","6.2y","Java; Aws",""
+"2","Rahul Chauhan","818439","LN7","SSCOAUD","63.6","Bench","0%","Mid","3.4y","Java","Aws"
+"3","Ankit Kulkarni","881017","P3A","SCM","55","Allocated","100%","Senior","6.9y","Java","Aws"
+"4","Vivaan Shetty","752965","BC4","I3L_COMFIN","55","Allocated","103%","Senior","6.8y","Java","Aws"
+"5","Aditya Shetty","125673","DM3","MARIOTT","45","Allocated","101%","Principal","18.3y","Java","Aws"
+"6","Sai Reddy","357809","IS8","ADM","45","Allocated","102%","Principal","22.5y","Java","Aws"
+"7","Neha Gupta","702322","DM7","ADM","45","Allocated","110%","Principal","17y","Java","Aws"
+"8","Rohan Reddy","140075","LN4","ADM","45","Allocated","123%","Principal","12.6y","Java","Aws"
+"9","Aadhya Naik","809688","DT4","ADM","25","Allocated","126%","Senior","9y","","Java; Aws"
+"10","Kunal Srinivasan","404197","MD","I3L_SSCAP","18.2","Allocated","113%","Junior","0.8y","Aws","Java"
+"11","Aditya Yadav","694267","P3A","ADM","15","Allocated","100%","Principal","17.1y","","Java; Aws"
+"12","Arjun Yadav","246213","DT4","INFRA","9","Allocated","113%","Mid","3.5y","","Java; Aws"
+"13","Aarohi Rao","549571","DT5","CROWN_PACK","5.4","Allocated","113%","Mid","2.6y","","Java; Aws"
